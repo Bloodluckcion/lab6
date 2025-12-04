@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа №6 - Управление состоянием</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Лабораторная работа №6</h1>
+        <div class="controls">
+            <button id="themeToggle">Переключить тему</button>
+            <button id="loadAllData">Загрузить все данные</button>
+            <button id="loadRace">Загрузить (гонка)</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Блок состояния приложения -->
+        <section class="status-panel">
+            <h2>Статус приложения</h2>
+            <div id="appStatus">Готово</div>
+            <div class="state-info">
+                <p>Тема: <span id="currentTheme">light</span></p>
+                <p>Загрузок: <span id="loadCount">0</span></p>
+                <p>Ошибок: <span id="errorCount">0</span></p>
+            </div>
+        </section>
+
+        <!-- Блок отзывов -->
+        <section class="reviews">
+            <h2>Отзывы клиентов</h2>
+            <div class="reviews-container">
+                <div id="reviewsList" class="loading">Загрузка отзывов...</div>
+                <button id="refreshReviews">Обновить отзывы</button>
+            </div>
+        </section>
+
+        <!-- Галерея изображений -->
+        <section class="gallery">
+            <h2>Галерея изображений</h2>
+            <div class="gallery-controls">
+                <button id="loadImages">Загрузить изображения</button>
+                <button id="clearGallery">Очистить галерею</button>
+            </div>
+            <div id="imagesContainer" class="images-grid">
+                <div class="loading">Изображения не загружены</div>
+            </div>
+        </section>
+
+        <!-- Блок ошибок -->
+        <section class="errors" id="errorsSection" style="display: none;">
+            <h2>Произошли ошибки:</h2>
+            <div id="errorsList"></div>
+            <button id="clearErrors">Очистить ошибки</button>
+        </section>
+    </main>
+
+    <script src="stateManager.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
