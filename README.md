@@ -71,3 +71,5 @@
 
 ## Скриншоты работы:
 
+![alt text]({EDA4AA45-6AD9-4B33-A7DE-F851AB28B8F8}.png)
+![alt text]({5E196817-98ED-4208-936E-66D5178F371C}.png)
