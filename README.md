@@ -31,14 +31,14 @@
 
 ### Структура проекта
 
-'''
+```
 📁 lab6/
    ├── index.html
    ├── README.md
    ├── script.js
    ├── stateManager.js
    └── styles.css
-'''
+```
 
 
 ## Ответы на вопросы:
